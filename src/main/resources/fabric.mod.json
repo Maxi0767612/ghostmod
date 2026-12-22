@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostmode",
+  "version": "1.0.0",
+  "name": "Ghost Mode",
+  "environment": "*",
+  "entrypoints": { "main": ["de.ghost.GhostMod"] },
+  "mixins": ["ghostmode.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
